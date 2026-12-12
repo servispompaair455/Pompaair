@@ -184,6 +184,8 @@ h1 em { color: var(--blue); font-style: normal; }
 footer { background: #f8faf9; }
 .footer-inner { height: 110px; display: flex; align-items: center; justify-content: space-between; }
 .footer-inner p { color: #87979b; font-size: 12px; }
+.footer-sitemap { color: var(--blue); font-size: 12px; font-weight: 700; }
+.footer-sitemap:hover { text-decoration: underline; }
 
 @media (max-width: 900px) {
   .nav-links { gap: 18px; margin-right: 20px; }
