@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://servispompaair455.github.io/Pompaair/sitemap.xml
